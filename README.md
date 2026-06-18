@@ -9,9 +9,6 @@
 
 A production-ready medical question-answering chatbot built with **Retrieval-Augmented Generation (RAG)**. It answers health-related questions by retrieving relevant passages from your own medical PDF library and grounding every response in that source material — eliminating hallucinations and keeping answers traceable to real medical literature.
 
-> **Disclaimer:** This chatbot is intended for informational and educational purposes only. It does not constitute medical advice. Always consult a qualified healthcare professional for personal health decisions.
-
----
 
 ## Table of Contents
 
@@ -75,9 +72,8 @@ PINECONE_API_KEY="your-pinecone-api-key"
 GOOGLE_API_KEY="AIzaSyXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
 ```
 
-Your Google API key is free and available at [aistudio.google.com](https://aistudio.google.com) — it starts with `AIza`.
+Your Google API key is free and available at [aistudio.google.com](https://aistudio.google.com) 
 
-> Never commit `.env` to version control. It is already listed in `.gitignore`.
 
 ### 4. Add your medical PDFs
 
@@ -106,7 +102,7 @@ What this does:
 
 Expected output:
 ```
-Loaded 2,240 text chunks. Uploading to Pinecone...
+Loaded 1,240 text chunks. Uploading to Pinecone...
 Index created and documents stored successfully.
 ```
 
