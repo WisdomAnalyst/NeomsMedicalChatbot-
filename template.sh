@@ -13,3 +13,6 @@ touch research/trials.ipynb
 touch requirements.txt
 
 echo "Directory and files created successfully"
+
+conda create -n medibot python =3.10 -y
+
